@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>POWERBOT SCREEN AI</title>
+    <link rel="stylesheet" href="style.css?v=screen-ai-clean-2">
+</head>
+<body>
+    <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+    <main class="app-shell">
+        <header class="topbar">
+            <div>
+                <h1>POWERBOT SCREEN AI</h1>
+            </div>
+            <div class="status-pill">
+                <span class="live-dot"></span>
+                VISION CORE
+            </div>
+        </header>
+
+        <section class="workspace">
+            <aside class="control-panel">
+                <label class="upload-zone" for="chart-input" id="upload-zone">
+                    <input id="chart-input" type="file" accept="image/png,image/jpeg,image/webp">
+                    <span class="upload-icon">▣</span>
+                    <strong>UPLOAD CHART IMAGE</strong>
+                    <small>PNG, JPG, WEBP screenshot before candle close</small>
+                </label>
+
+                <button id="analyze-btn" type="button">ANALYZE SCREEN</button>
+            </aside>
+
+            <section class="chart-stage">
+                <div class="chart-frame">
+                    <canvas id="chart-canvas"></canvas>
+                    <div id="empty-state">
+                        <span>SCREEN AI</span>
+                        <strong>Upload a platform chart screenshot</strong>
+                    </div>
+                </div>
+                <div id="debug-strip" class="debug-strip"></div>
+            </section>
+
+            <aside class="result-panel" id="result-panel">
+                <div class="result-header wait">
+                    <span id="result-direction">WAIT</span>
+                    <small id="result-pair">NEXT CANDLE ANALYSIS</small>
+                </div>
+
+                <div class="strength-meter">
+                    <div>
+                        <span>STRENGTH</span>
+                        <strong id="strength-value">0%</strong>
+                    </div>
+                    <div class="meter-track">
+                        <div id="meter-fill"></div>
+                    </div>
+                </div>
+
+                <div class="stat-grid">
+                    <div>
+                        <span>CANDLES</span>
+                        <strong id="candles-value">0</strong>
+                    </div>
+                    <div>
+                        <span>TREND</span>
+                        <strong id="trend-value">--</strong>
+                    </div>
+                    <div>
+                        <span>ENTRY</span>
+                        <strong id="entry-value">NEXT</strong>
+                    </div>
+                    <div>
+                        <span>QUALITY</span>
+                        <strong id="quality-value">0%</strong>
+                    </div>
+                    <div>
+                        <span>SCENARIO</span>
+                        <strong id="scenario-value">--</strong>
+                    </div>
+                    <div>
+                        <span>PRICE ZONE</span>
+                        <strong id="price-zone-value">--</strong>
+                    </div>
+                </div>
+
+                <div class="engine-list" id="engine-list"></div>
+
+                <div class="reason-box">
+                    <span>AI REASON</span>
+                    <p id="reason-text">Waiting for a chart screenshot.</p>
+                </div>
+            </aside>
+        </section>
+    </main>
+    <script src="app.js?v=screen-ai-clean-2"></script>
+</body>
+</html>
